@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "day": "node js/run.js"
+    "day": "node js/run.js",
+    "watch": "node js/run.js --watch"
   }
 }

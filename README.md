@@ -33,6 +33,9 @@ cp .env.example .env              # add your AoC session cookie
 scripts/new-day.sh 1              # create day 1 files, fetch input
 python3 python/run.py 1           # run Python  (add --example for the example input)
 node js/run.js 1                  # run JavaScript (or: npm run day -- 1)
+
+python3 python/run.py 1 --watch   # re-run Python on every save
+npm run watch -- 1                # re-run JavaScript on every save
 ```
 
 Requires Python 3.9+ and Node 18+. No dependencies.
