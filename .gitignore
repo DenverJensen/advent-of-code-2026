@@ -1,0 +1,10 @@
+# Puzzle inputs and text must not be published (adventofcode.com/about)
+inputs/
+*.input.txt
+.env
+# Python
+__pycache__/
+.venv/
+# JS
+node_modules/
+.DS_Store
