@@ -13,7 +13,7 @@ Part 2: unlocks after you submit part 1.
 
 def part1(data: str):
     lines = data.splitlines()
-    return None
+    return lines 
 
 
 def part2(data: str):
